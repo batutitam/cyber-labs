@@ -29,7 +29,7 @@
 
 ### 01. Network Fundamentals
 
-- [HTTP Server Lab](01-network-fundamentals/http-server-lab/README.md) — локальный HTTP-сервер на Python, демонстрирующий обработку GET и POST-запросов, HTTP headers, JSON и обработку ошибок.
+- [HTTP Server Lab](01-security-fundamentals/http-server-lab/README.md) — локальный HTTP-сервер на Python, демонстрирующий обработку GET и POST-запросов, HTTP headers, JSON и обработку ошибок.
 - Network Traffic Analysis Lab — анализ сетевого трафика с использованием Wireshark и tshark, изучение DNS, TCP и HTTP.
 
 ### 02. Windows and Linux Logs

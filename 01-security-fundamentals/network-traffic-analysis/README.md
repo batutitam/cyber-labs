@@ -6,6 +6,14 @@
 
 Лабораторная работа выполнена в собственной учебной среде на Ubuntu (WSL2).
 
+
+Команды с относительными путями рассчитаны на запуск из каталога этой лабораторной работы. Перед началом перейдите в него из корня репозитория:
+
+```bash
+cd 01-security-fundamentals/network-traffic-analysis
+```
+Каталог `captures/` используется для локальных PCAP-файлов. Захваты сетевого трафика не включаются в Git-репозиторий.
+
 ## 2. Используемые инструменты
 
 - **Ubuntu (WSL2)** — операционная среда.
@@ -141,7 +149,7 @@ Content-Type: text/plain
 Для отображения HTTP-пакетов применялся Display Filter:
 
 ```bash
-tshark -r ~/cyber-labs/http-traffic.pcap -Y "http"
+tshark -r captures/http-traffic.pcap -Y "http"
 ```
 
 В результате были обнаружены HTTP GET Request и HTTP 200 OK Response.
@@ -167,7 +175,7 @@ tshark -i lo -f "tcp port 8000"
 Пример:
 
 ```bash
-tshark -r ~/cyber-labs/http-traffic.pcap -Y "tcp.flags.syn == 1"
+tshark -r captures/http-traffic.pcap -Y "tcp.flags.syn == 1"
 ```
 
 Также проверялись фильтры:
@@ -186,19 +194,19 @@ tshark -r ~/cyber-labs/http-traffic.pcap -Y "tcp.flags.syn == 1"
 ```bash
 tshark -i lo -f "tcp port 8000" \
 -a duration:20 \
--w ~/cyber-labs/http-traffic.pcap
+-w captures/http-traffic.pcap
 ```
 
 Для повторного анализа использовалась команда:
 
 ```bash
-tshark -r ~/cyber-labs/http-traffic.pcap
+tshark -r captures/http-traffic.pcap
 ```
 
 Для отображения TCP Conversations:
 
 ```bash
-tshark -r ~/cyber-labs/http-traffic.pcap -q -z conv,tcp
+tshark -r captures/http-traffic.pcap -q -z conv,tcp
 ```
 
 ### Результаты TCP Conversation
