@@ -1,60 +1,73 @@
 # Cybersecurity Labs & Portfolio
 
-Коллекция практических лабораторных работ по информационной безопасности, технических исследований, Python-инструментов и проектов в области кибербезопасности.
+Практическое портфолио по информационной безопасности. Репозиторий содержит лабораторные работы, технические исследования и инструменты, созданные в процессе самостоятельного обучения и практики.
 
-Репозиторий содержит результаты самостоятельного обучения, практические задания и исследования, выполненные в контролируемой лабораторной среде.
+Работы выполняются в контролируемой учебной среде.
 
-## Основные направления
+## Направления обучения
 
-- Network Fundamentals and Traffic Analysis
-- Linux and Windows Security
-- Blue Team and SOC Operations
-- SIEM and Security Monitoring
-- Incident Response
-- Python for Cybersecurity
+- Security Fundamentals
+- Windows & Endpoint Security
+- SIEM & Detection Engineering
+- Python & Security Automation
+- Security Engineering
 - AI Security
 
 ## Структура репозитория
 
-| Директория | Описание |
+```text
+cyber-labs/
+├── 01-security-fundamentals/
+│   ├── http-server-lab/
+│   ├── network-traffic-analysis/
+│   ├── linux-system-log-analysis/
+│   └── linux-authentication-log-analysis/
+│
+├── 02-windows-endpoint-security/
+│   └── sysmon-powershell-network-investigation/
+│
+└── README.md
+```
+
+## Практические лабораторные работы
+
+### 01. Security Fundamentals
+
+| Лабораторная работа | Содержание |
 |---|---|
-| `01-network-fundamentals/` | Основы сетевых технологий, HTTP и анализ сетевого трафика |
-| `02-windows-linux-logs/` | Анализ журналов событий Linux и Windows |
-| `03-phishing-investigation/` | Анализ и расследование фишинговых атак |
-| `04-siem-investigations/` | SIEM-запросы, анализ alerts и расследование событий |
-| `05-incident-response/` | Практические задания по Incident Response |
-| `06-python-tools/` | Инструменты и скрипты на Python для задач информационной безопасности |
+| [HTTP Server Lab](01-security-fundamentals/http-server-lab/README.md) | Работа HTTP-сервера, HTTP-запросы и ответы, анализ с помощью curl |
+| [Network Traffic Analysis](01-security-fundamentals/network-traffic-analysis/README.md) | Анализ сетевого трафика и исследование сетевых соединений |
+| [Linux System Log Analysis](01-security-fundamentals/linux-system-log-analysis/README.md) | Исследование системных журналов Linux |
+| [Linux Authentication Log Analysis](01-security-fundamentals/linux-authentication-log-analysis/README.md) | Анализ событий аутентификации и выявление подозрительной активности |
 
-## Практические проекты
+### 02. Windows & Endpoint Security
 
-### 01. Network Fundamentals
+| Лабораторная работа | Содержание |
+|---|---|
+| [Sysmon PowerShell Network Investigation](02-windows-endpoint-security/sysmon-powershell-network-investigation/README.md) | Исследование событий Sysmon, PowerShell и сетевой активности конечной системы |
 
-- [HTTP Server Lab](01-security-fundamentals/http-server-lab/README.md) — локальный HTTP-сервер на Python, демонстрирующий обработку GET и POST-запросов, HTTP headers, JSON и обработку ошибок.
-- Network Traffic Analysis Lab — анализ сетевого трафика с использованием Wireshark и tshark, изучение DNS, TCP и HTTP.
+## Учебная дорожная карта
 
-### 02. Windows and Linux Logs
+Следующие направления будут добавляться по мере выполнения практических проектов:
 
-- Linux System Log Analysis — исследование системных журналов Linux с использованием `journalctl` и командной строки.
-- Authentication Log Analysis — анализ Linux Authentication Logs, исследование SSH-аутентификации, обнаружение подозрительных попыток входа и оценка событий `sudo`.
+1. SIEM & Detection Engineering
+2. Python & Security Automation
+3. Security Engineering
+4. AI Security Fundamentals
+5. AI Agents Security
+6. AI Red Teaming
+7. Advanced AI Security
 
-## Подход к обучению
+## Подход к лабораторным работам
 
-Все проекты выполняются в формате практических лабораторных работ в локальной или специально подготовленной учебной среде.
+Каждая лабораторная работа направлена на развитие практических навыков:
 
-Каждый проект включает:
+- настройка и исследование учебной инфраструктуры;
+- сбор и анализ событий и журналов;
+- выявление подозрительной активности;
+- применение инструментов командной строки и автоматизации;
+- документирование методики, результатов и выводов.
 
-- постановку задачи и цели исследования;
-- описание используемых инструментов и методологии;
-- анализ полученных данных;
-- технические наблюдения и выводы;
-- документацию и результаты практической работы.
+## О проекте
 
-Основной акцент сделан на практическом применении инструментов, анализе событий информационной безопасности и развитии навыков технического расследования.
-
-## Отказ от ответственности
-
-Все практические работы выполняются в локальной или явно разрешённой среде.
-
-Репозиторий предназначен исключительно для образовательных и исследовательских целей.
-
-Представленные проекты являются учебными лабораторными работами и не позиционируются как готовые промышленные решения.
+Репозиторий развивается последовательно: выполненные работы документируются и публикуются после проверки. Новые направления добавляются по мере освоения соответствующих тем.
