@@ -10,7 +10,7 @@
 Команды с относительными путями рассчитаны на запуск из каталога этой лабораторной работы. Перед началом перейдите в него из корня репозитория:
 
 ```bash
-cd 01-security-fundamentals/network-traffic-analysis
+cd 01-networking/network-traffic-analysis
 ```
 Каталог `captures/` используется для локальных PCAP-файлов. Захваты сетевого трафика не включаются в Git-репозиторий.
 
@@ -98,10 +98,12 @@ tshark -i any -f "port 53" -a duration:30 \
 
 Для исследования TCP-соединения использовался локальный HTTP-сервер на порту `8000`.
 
-Запуск сервера:
+### Запуск сервера:
+
+HTTP - сервер располагается по пути 03-web-api-security\http-fundamentals\http-server-lab\server.py. Перед началом захвата трафика запустите его в отдельном терминале. Этот сервер предназначен исключительно для локального учебного тестирования.
 
 ```bash
-python3 server.py
+python3 ../../03-web-api-security/http-fundamentals/http-server-lab/server.py
 ```
 
 Захват трафика:

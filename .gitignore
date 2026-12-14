@@ -1,2 +1,39 @@
+
+# Environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Private keys and credentials
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/internal_users.yml
+**/wazuh_indexer_ssl_certs/
+
+# Packet captures
 *.pcap
+*.pcapng
+**/captures/
+
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environments and temporary data
 /offline-lab/
+
+# Temporary files and logs
+*.tmp
+*.bak
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
