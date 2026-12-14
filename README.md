@@ -1,73 +1,158 @@
-# Cybersecurity Labs & Portfolio
+# Cyber Labs — Red Team Engineering Portfolio
 
-Практическое портфолио по информационной безопасности. Репозиторий содержит лабораторные работы, технические исследования и инструменты, созданные в процессе самостоятельного обучения и практики.
+Репозиторий для системного изучения Cybersecurity с целевой специализацией **Red Team Engineering** и основным фокусом на **Web Application Security и API Security**.
 
-Работы выполняются в контролируемой учебной среде.
+Здесь собраны практические проекты, исследования, технические заметки и результаты лабораторных работ.
 
-## Направления обучения
+## Основная цель
 
-- Security Fundamentals
-- Windows & Endpoint Security
-- SIEM & Detection Engineering
-- Python & Security Automation
-- Security Engineering
-- AI Security
+Развитие инженерных компетенций в следующих направлениях:
+
+- Networking Fundamentals.
+- Linux и Windows Infrastructure.
+- Web Technologies.
+- Web Application Security.
+- API Security.
+- Reconnaissance.
+- Red Team Operations.
+- Active Directory Security.
+- Detection Awareness.
+
+Основной принцип обучения: сначала понимание технологий и механизмов, затем исследование их безопасности и применение инструментов.
+
+## Учебная программа
+
+Полная последовательность обучения, модули, сроки и критерии перехода описаны в:
+
+[LEARNING-PLAN.md](./LEARNING-PLAN.md)
+
+Текущий прогресс и история выполненных работ:
+
+[PROGRESS.md](./PROGRESS.md)
 
 ## Структура репозитория
 
 ```text
 cyber-labs/
-├── 01-security-fundamentals/
-│   ├── http-server-lab/
-│   ├── network-traffic-analysis/
-│   ├── linux-system-log-analysis/
-│   └── linux-authentication-log-analysis/
+├── 01-networking/
+│   └── network-traffic-analysis/
 │
-├── 02-windows-endpoint-security/
-│   └── sysmon-powershell-network-investigation/
+├── 02-infrastructure/
+│   ├── linux/
+│   │   ├── linux-system-log-analysis/
+│   │   └── linux-authentication-log-analysis/
+│   │
+│   └── windows-endpoint-security/
+│       └── sysmon-powershell-network-investigation/
 │
-└── README.md
+├── 03-web-api-security/
+│   └── http-fundamentals/
+│       └── http-server-lab/
+│
+├── 04-red-team-operations/
+│
+├── 05-detection-engineering/
+│
+├── LEARNING-PLAN.md
+├── PROGRESS.md
+├── README.md
+└── .gitignore
 ```
 
-## Практические лабораторные работы
+Структура отражает целевую организацию портфолио. Новые каталоги будут добавляться по мере появления завершённых проектов.
 
-### 01. Security Fundamentals
+## Опубликованные проекты
 
-| Лабораторная работа | Содержание |
-|---|---|
-| [HTTP Server Lab](01-security-fundamentals/http-server-lab/README.md) | Работа HTTP-сервера, HTTP-запросы и ответы, анализ с помощью curl |
-| [Network Traffic Analysis](01-security-fundamentals/network-traffic-analysis/README.md) | Анализ сетевого трафика и исследование сетевых соединений |
-| [Linux System Log Analysis](01-security-fundamentals/linux-system-log-analysis/README.md) | Исследование системных журналов Linux |
-| [Linux Authentication Log Analysis](01-security-fundamentals/linux-authentication-log-analysis/README.md) | Анализ событий аутентификации и выявление подозрительной активности |
+### 01 — Networking
 
-### 02. Windows & Endpoint Security
+**Network Traffic Analysis**
 
-| Лабораторная работа | Содержание |
-|---|---|
-| [Sysmon PowerShell Network Investigation](02-windows-endpoint-security/sysmon-powershell-network-investigation/README.md) | Исследование событий Sysmon, PowerShell и сетевой активности конечной системы |
+- DNS analysis.
+- TCP handshake.
+- HTTP traffic.
+- TShark.
+- PCAP investigation.
 
-## Учебная дорожная карта
+### 02 — Infrastructure
 
-Следующие направления будут добавляться по мере выполнения практических проектов:
+**Linux System Log Analysis**
 
-1. SIEM & Detection Engineering
-2. Python & Security Automation
-3. Security Engineering
-4. AI Security Fundamentals
-5. AI Agents Security
-6. AI Red Teaming
-7. Advanced AI Security
+Исследование системных журналов Linux.
 
-## Подход к лабораторным работам
+**Linux Authentication Log Analysis**
 
-Каждая лабораторная работа направлена на развитие практических навыков:
+Анализ событий аутентификации и журналов входа.
 
-- настройка и исследование учебной инфраструктуры;
-- сбор и анализ событий и журналов;
-- выявление подозрительной активности;
-- применение инструментов командной строки и автоматизации;
-- документирование методики, результатов и выводов.
+**Sysmon PowerShell Network Investigation**
 
-## О проекте
+Исследование PowerShell activity и сетевых событий Windows с использованием Sysmon.
 
-Репозиторий развивается последовательно: выполненные работы документируются и публикуются после проверки. Новые направления добавляются по мере освоения соответствующих тем.
+### 03 — Web/API Security
+
+**HTTP Server Lab**
+
+Практическое исследование HTTP-сервера и клиент-серверного взаимодействия.
+
+## Технологии и инструменты
+
+В процессе обучения используются:
+
+- Linux / Ubuntu.
+- Windows 11.
+- PowerShell.
+- Docker / Docker Compose.
+- Wireshark / TShark.
+- Nmap.
+- Burp Suite.
+- Python.
+- Git / GitHub.
+- Wazuh.
+- Sysmon.
+
+Список будет расширяться по мере изучения новых направлений.
+
+## Учебная среда
+
+Основная среда:
+
+- Windows 11.
+- Ubuntu WSL2.
+- Docker Desktop.
+- Локальные лабораторные стенды.
+
+Практические исследования проводятся в собственной лаборатории или в средах, где тестирование явно разрешено.
+
+## Стандарты оформления проектов
+
+Каждый завершённый проект должен содержать:
+
+1. **Objective** — цель исследования.
+2. **Environment** — используемая среда.
+3. **Methodology** — методология.
+4. **Tools** — применяемые инструменты.
+5. **Execution** — ход выполнения.
+6. **Results** — полученные результаты.
+7. **Analysis** — анализ и интерпретация.
+8. **Lessons Learned** — выводы и полученные знания.
+
+В репозитории запрещено хранить пароли, API keys, токены, приватные ключи и другие секреты.
+
+## Прогресс
+
+Прогресс обучения фиксируется в [PROGRESS.md](./PROGRESS.md).
+
+Программа обучения находится в [LEARNING-PLAN.md](./LEARNING-PLAN.md).
+
+## Принцип работы
+
+Репозиторий предназначен не для накопления случайных команд, а для демонстрации реальных технических компетенций.
+
+Приоритет:
+- понимание механизмов;
+- самостоятельное исследование;
+- воспроизводимые результаты;
+- техническая точность;
+- качественная документация;
+- постепенное усложнение задач.
+
+**Long-term goal: Red Team Engineer — Web/API Security specialization.**
